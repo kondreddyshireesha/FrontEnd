@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>BMI Calculater</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="/BMICalculator/script.js"></script>
+  </head>
+  <body>
+    <section class="webpage">
+      <section class="h-tag">
+    <section class="header">
+      <image class="h-img" src="/BMICalculator/images/dilimage.PNG.png"></image>     
+      <div>
+       <h1 class="headline">BMI Calculator</h1></br>
+      <p>Calculate Your Body Masss Index</p>
+      </div>
+      
+    </section>
+    <section class="internalbody">
+      <div class="information">
+        <h2>Enter Your Name</h2>
+        <input id ="input-name"class="input" placeholder="Your Name" type="text" />
+        <h2>Weight(Cm)</h2>
+        <input class="input" id="input-weight"placeholder="Weight In kg" type="number" />
+        <h2>Enter Height(cm)</h2>
+        <input class="input" id="input-height" placeholder="Height in cm" type="number" />
+        <button class="calculation" onclick="calculation();">Calculation BMI</button>
+        <button class="reset"  onclick="resetcalculation()"">Reset</button>
+      </div>
+      <div class="result-section">
+      <img class="boy" src="/BMICalculator/images/boy.png">
+      </div>
+    </section>
+    <section class="result-box">
+      <h2 id="text" class="text">Name BMI Result</h2>
+      <h1 id="BMI-output">BMI</h1>
+      <button id="result">Result</button>
+      </section>
+    </section>
+    </section>
+  </body>
+</html>

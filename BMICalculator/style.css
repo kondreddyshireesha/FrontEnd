@@ -1,0 +1,179 @@
+.header{
+margin-top: 0px;
+  display: flex;
+  flex-direction: rows;
+ 
+  margin-bottom: 0px;
+   
+  
+}
+
+.h-img{
+    width: 130px;
+    height: 100px;
+    display: block;
+    margin: 15px;
+
+}
+.headline{
+    font-family:Arial, Helvetica, sans-serif;
+    font-style: 5px ;
+    font-size: 40px;
+    color:black;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+p{
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgba(0, 0, 0, 0.774);
+    font-weight: 100;
+    font-size: 20px;
+    margin-top: 2px;
+}
+.internalbody{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+input{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    border-color: aliceblue;
+    border-radius: 5px;
+    height:40px;
+    width:300px;
+    padding: 5px;
+    font-size: 30px;
+}
+
+.input::placeholder{
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+    color: gray;
+}
+ 
+.information{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin: 30px;
+    margin-bottom: 0px;
+}
+h2{
+  font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    display: block;
+    margin-bottom: 8px;
+    color: black;
+   
+}
+
+.calculation{
+    background-color: rgba(0, 0, 255, 0.768);
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    width:200px;
+    height:50px;
+    color:white;
+    padding: 10px;
+   cursor: pointer; 
+     font-weight: bold;
+     font-size: 18px;
+     margin-left: 70px;
+     margin-top: 30px;
+   
+
+}
+.reset{
+    height:50px;
+    width:200px;
+    border-color: black;
+    border-radius: 8px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.921);
+    font-weight: bold;
+   font-weight: 100;
+   font-size: 25px;
+   font-weight: bold;
+    margin-top: 30px;
+    margin-left: 70px;
+    cursor: pointer;
+}
+.boy{
+   
+    height:450px;
+    width:350px;
+    margin: 30px;
+}
+
+.result-box{
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color:rgba(0, 0, 0, 0.888);
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    text-align: center;
+}
+.text{
+     font-family: 'Poppins', sans-serif;
+ 
+    font-size: 25px;
+    color: white;
+}
+
+#BMI-output{
+    font-size: 24px;
+    font-weight: bold;
+     color: #16A34A;
+    margin-top: 15px;
+    font-weight:100px bold;
+     font-family: 'Poppins', sans-serif;
+  
+}
+#result{
+     font-family: 'Poppins', sans-serif;
+    color: #16A34A;
+    border-radius: 8px;
+    width:200px;
+    border:3px solid green ;
+     background-color: black;
+    height:50px;
+    font-size: 25px;
+}
+.webpage{ 
+    /* background-color: antiquewhite; */
+    background-color: aliceblue;
+    border:3px solid black;
+    width: 900px;
+    margin-right: 30px;
+    max-width:90%;
+    padding: 15px;
+    margin-left: 40px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    max-width: 95%;
+    
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    place-items: center;
+    min-width: 95%;
+    /* overflow: hidden; */
+    
+}
+.imformation{
+     margin: 40px;
+}
