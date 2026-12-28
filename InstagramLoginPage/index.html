@@ -1,0 +1,47 @@
+<!-- Body
+ └── Main Container
+      └── Login Card
+           ├── Heading
+           ├── Login Form
+           │    ├── Email Label
+           │    ├── Email Input
+           │    ├── Password Label
+           │    ├── Password Input
+           │    └── Login Button
+           ├── Forgot Password Link
+           └── Signup Link -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>User Login Form</title>
+    <link rel="stylesheet" href="/InstagramLoginPage/style.css" />
+    <script src="/InstagramLoginPage/script.js"></script>
+  </head>
+  <body>
+    <section class="MainContainer">
+      <section class="LoginCard">
+        <section class="Heading">
+          <p class="headline">Login</p>
+        </section>
+        <section class="LoginForm">
+          <div class="block">
+            <p class="label">Email</p>
+            <input type="text" placeholder="Email" class="Email-input" />
+          </div>
+          <div class="block-p">
+            <p class="label">Password</p>
+            <input type="text" placeholder="Password" class="password" />
+            <span id="togglePassword" onclick="Password()">👁️</span>
+          </div>
+          <button class="Login"><span>Log in</span></button>
+        </section>
+        <section class="ForgotPasswordLink">
+          <p><a href="#">Forget password ?</a></p>
+        </section>
+        <section class="SignupLink">
+          <p>don't have an account ?<a href="#">Sign up</a></p>
+        </section>
+      </section>
+    </section>
+  </body>
+</html>
